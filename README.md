@@ -1,6 +1,6 @@
 # Neythal (நெய்தல்)
 Coastal intelligence prototype for the BUILD 2036 Climate & Clean Energy hackathon.
-Neythal is the Sangam-era Tamil word for the seashore landscape. Pilot: Gulf of Mannar.
+Neythal is the Sangam - era Tamil word for the seashore landscape. Pilot: Gulf of Mannar and other coastal parts of India.
 
 ## Run (Windows)
     python -m venv .venv
