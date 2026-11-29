@@ -341,8 +341,8 @@ These are potential development directions, not claims of currently operational 
 A two-member development team working on marine environmental intelligence, data integration, interactive visualization and prototype AI decision-support tools.
 
 **Team members:**
-- [Barathi Kanimozhi K - Dashboard, data integration, regions, theme, environmental models]
-- [Guhasree Ramamurthy - AI engine, alerts, testing]
+- Barathi Kanimozhi K - Dashboard, data integration, regions, theme, environmental models
+- Guhasree Ramamurthy - AI engine, alerts, testing
 
 ---
 
