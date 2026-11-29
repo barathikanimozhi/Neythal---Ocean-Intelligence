@@ -279,22 +279,22 @@ Demo data is generated for interface and calculation testing only.
 
 ## 📁 Project structure
 
-app.py                 Dashboard: navigation, pages, charts, maps
-check_noaa.py          Prints what the NOAA server answers (diagnostics)
-conftest.py            Lets pytest import the modules package
-modules/
-  regions.py           Allow-listed regions, bounding boxes, sample points
-  data_sources.py      NOAA, OBIS, chlorophyll and habitat retrieval
-  theme.py             Light/dark palettes and the animated ocean scene
-  models.py            Risk score, energy, carbon and what-if calculations
-  models_ai.py         Risk score variant used by the AI engine
-  ai_engine.py         Combines risk, chlorophyll anomaly and alerts
-  pollution.py         Chlorophyll anomaly analysis
-  alerts.py            Alert levels and wording
-  energy.py, carbon.py Energy and carbon calculation helpers
-  compare.py           Region comparison helpers (not yet on a page)
-tests/                 Unit tests for every model module
-.streamlit/config.toml Local-only server and security settings
+|app.py|                 |Dashboard: navigation, pages, charts, maps|
+|check_noaa.py|          |Prints what the NOAA server answers (diagnostics)|
+|conftest.py|            |Lets pytest import the modules package|
+|modules/|
+|regions.py|             |Allow-listed regions, bounding boxes, sample points|
+|data_sources.py|        |NOAA, OBIS, chlorophyll and habitat retrieval|
+|theme.py|               |Light/dark palettes and the animated ocean scene|
+|models.py|              |Risk score, energy, carbon and what-if calculations|
+|models_ai.py|           |Risk score variant used by the AI engine|
+|ai_engine.py|           |Combines risk, chlorophyll anomaly and alerts|
+|pollution.py|           |Chlorophyll anomaly analysis|
+|alerts.py|              |Alert levels and wording|
+|energy.py, carbon.py|   |Energy and carbon calculation helpers|
+|compare.py|             |Region comparison helpers (not yet on a page)|
+|tests/|                 |Unit tests for every model module|
+|.streamlit/config.toml| |Local-only server and security settings|
 
 ---
 
