@@ -277,7 +277,7 @@ Demo data is generated for interface and calculation testing only.
 
 ---
 
-## Project structure
+## 📁 Project structure
 
 app.py                 Dashboard: navigation, pages, charts, maps
 check_noaa.py          Prints what the NOAA server answers (diagnostics)
