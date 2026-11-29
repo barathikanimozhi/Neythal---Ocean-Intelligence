@@ -14,7 +14,4 @@ Prototype decision-support tool. Scores are screening aids, not validated predic
 Demo mode uses synthetic data and is always labelled. Species records are not abundance.
 Habitat and pollution feeds are not connected yet. Never harvest seagrass for energy.
 
-## Security notes
-HTTPS-only allow-listed hosts, timeouts, response-size cap, numeric-only query values,
-escaped text in HTML, input validation in models, XSRF on, localhost bind, no secrets in repo.
-Run `pip install pip-audit && pip-audit` before submission.
+
