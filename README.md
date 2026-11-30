@@ -361,6 +361,7 @@ NEYTHAL explores how accessible environmental intelligence and responsible techn
 **Ocean Intelligence. Blue Energy. A Sustainable Future.**
 
 *Understanding our oceans. Protecting our coastlines. Exploring a sustainable blue future.*
+*Coast Understood*
 
 </p>
 
