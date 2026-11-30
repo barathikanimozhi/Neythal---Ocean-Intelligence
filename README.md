@@ -1,4 +1,4 @@
-# 🌊 NEYTHAL — Ocean Intelligence for a Sustainable Future
+# 🌊 NEYTHAL - Ocean Intelligence
 
 ### AI-Powered Marine Ecosystem, Climate Intelligence & Blue Bioenergy Platform
 
