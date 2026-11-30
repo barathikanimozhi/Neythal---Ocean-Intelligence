@@ -1,6 +1,6 @@
 # 🌊 NEYTHAL - Ocean Intelligence
 
-### AI-Powered Marine Ecosystem, Climate Intelligence & Blue Bioenergy Platform
+### AI - Powered Marine Ecosystem, Climate Intelligence & Blue Bioenergy Platform
 
 **Ocean Intelligence. Blue Energy. A Sustainable Future.**
 
@@ -10,7 +10,7 @@
 
 **NEYTHAL (நெய்தல்)** takes its name from *Neithal*, the coastal seashore landscape in classical Tamil literature. Inspired by the relationship between coastal communities and the ocean, NEYTHAL brings marine environmental information, interactive visualizations and prototype AI-based decision-support tools into one platform.
 
-Developed for **BUILD 2036 — Climate & Clean Energy**, NEYTHAL explores how technology can support marine ecosystem awareness, responsible blue-energy exploration and coastal sustainability.
+Developed for **BUILD 2036 - Climate & Clean Energy**, NEYTHAL explores how technology can support marine ecosystem awareness, responsible blue-energy exploration and coastal sustainability.
 
 ---
 
@@ -18,11 +18,11 @@ Developed for **BUILD 2036 — Climate & Clean Energy**, NEYTHAL explores how te
 
 Marine and coastal ecosystems are facing increasing environmental pressures:
 
-- Rising sea-surface temperatures and marine heat stress.
+- Rising sea - surface temperatures and marine heat stress.
 - Threats to coral reefs, seagrass meadows and mangrove ecosystems.
 - Biodiversity information spread across multiple databases.
-- Changing ocean conditions and water-quality indicators.
-- The need for responsible, sustainable blue-economy opportunities.
+- Changing ocean conditions and water - quality indicators.
+- The need for responsible, sustainable blue - economy opportunities.
 - Difficulty accessing and interpreting different environmental datasets together.
 
 Understanding these changes requires information from multiple scientific sources. NEYTHAL aims to make selected environmental information easier to explore through a unified dashboard.
@@ -36,9 +36,9 @@ NEYTHAL is a Streamlit-based marine intelligence platform that combines:
 - Coastal habitat reference mapping.
 - Prototype environmental risk analysis.
 - Seaweed-based bioenergy scenario estimation.
-- Blue-carbon scenario estimation.
-- User-controlled ocean future simulations.
-- Environmental indicator and early-warning interpretation.
+- Blue - carbon scenario estimation.
+- User - controlled ocean future simulations.
+- Environmental indicator and early - warning interpretation.
 
 The initial pilot focus is the **Gulf of Mannar, Tamil Nadu, India**, with additional enabled regional profiles.
 
@@ -48,28 +48,28 @@ The initial pilot focus is the **Gulf of Mannar, Tamil Nadu, India**, with addit
 
 NEYTHAL currently provides nine core tools, organized into three groups.
 
-### 1. Observe — Understand the Ocean
+### 1. Observe - Understand the Ocean
 
 | Module | Description |
 |---|---|
-| 🐚 **Ocean Overview** | Displays selected sea-surface temperature, temperature anomaly, Degree Heating Weeks and a prototype monitoring-priority score. |
-| 🌡️ **Climate Monitor** | Explores historical sea-surface temperature, temperature anomalies and coral heat-stress indicators. |
+| 🐚 **Ocean Overview** | Displays selected sea-surface temperature, temperature anomaly, Degree Heating Weeks and a prototype monitoring - priority score. |
+| 🌡️ **Climate Monitor** | Explores historical sea - surface temperature, temperature anomalies and coral heat - stress indicators. |
 | 🐠 **Marine Life Explorer** | Visualizes marine species occurrence records, observation locations and species information. |
 | 🪸 **Habitat Intelligence** | Maps coral reef, mangrove, seagrass and protected-area reference layers. |
 
-### 2. Estimate — Explore Sustainable Possibilities
+### 2. Estimate - Explore Sustainable Possibilities
 
 | Module | Description |
 |---|---|
-| ⚡ **BlueEnergy AI** | Explores hypothetical electricity generation from cultivated seaweed biomass using editable methane-yield, efficiency and process-energy assumptions. |
+| ⚡ **BlueEnergy AI** | Explores hypothetical electricity generation from cultivated seaweed biomass using editable methane - yield, efficiency and process-energy assumptions. |
 | 🌿 **BlueCarbon AI** | Estimates illustrative carbon accumulation scenarios for selected coastal ecosystems. |
-| 🔮 **Ocean Digital Twin** | Allows users to change warming, habitat-pressure and pollution-pressure assumptions and compare resulting prototype risk scores. |
+| 🔮 **Ocean Digital Twin** | Allows users to change warming, habitat - pressure and pollution - pressure assumptions and compare resulting prototype risk scores. |
 
-### 3. Protect — Support Environmental Awareness
+### 3. Protect - Support Environmental Awareness
 
 | Module | Description |
 |---|---|
-| 🚨 **Early Warning Centre** | Interprets NOAA coral heat-stress thresholds and prototype monitoring-priority scores. |
+| 🚨 **Early Warning Centre** | Interprets NOAA coral heat - stress thresholds and prototype monitoring-priority scores. |
 | ⚠️ **Pollution Watch** | Visualizes chlorophyll-a observations as an indicator of algal biomass and supports further investigation. |
 
 ---
@@ -82,7 +82,7 @@ NEYTHAL includes a modular prototype analysis engine.
 
 Calculates a prototype monitoring-priority score using selected environmental indicators:
 
-- Sea-surface temperature anomaly.
+- Sea - surface temperature anomaly.
 - Habitat pressure.
 - Pollution pressure.
 
@@ -90,9 +90,9 @@ The score is designed as an explainable screening aid. It is not a validated pre
 
 ### OceanFuture AI
 
-Allows users to explore hypothetical warming and environmental-pressure scenarios and observe how the prototype risk score changes.
+Allows users to explore hypothetical warming and environmental - pressure scenarios and observe how the prototype risk score changes.
 
-It is a user-controlled what-if model, not a climate forecast.
+It is a user - controlled what - if model, not a climate forecast.
 
 ### BlueEnergy AI
 
@@ -115,7 +115,7 @@ Estimates illustrative carbon accumulation using:
 - Ecosystem area.
 - Annual carbon accumulation rate.
 - Scenario duration.
-- Carbon and carbon-dioxide-equivalent units.
+- Carbon and carbon - dioxide - equivalent units.
 
 These estimates are not verified local carbon inventories or carbon credits.
 
@@ -206,7 +206,7 @@ NEYTHAL includes:
 
 Follow these instructions to run NEYTHAL on Windows.
 
-### Step 1 — Clone the repository
+### Step 1 - Clone the repository
 
 Open PowerShell or the VS Code terminal:
 
@@ -220,13 +220,13 @@ Move into the project directory:
 cd Neythal---Ocean-Intelligence
 ```
 
-### Step 2 — Create a virtual environment
+### Step 2 - Create a virtual environment
 
 ```powershell
 python -m venv .venv
 ```
 
-### Step 3 — Activate the environment
+### Step 3 - Activate the environment
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
@@ -240,14 +240,14 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 
 Then activate the environment again.
 
-### Step 4 — Install dependencies
+### Step 4 - Install dependencies
 
 ```powershell
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-### Step 5 — Launch NEYTHAL
+### Step 5 - Launch NEYTHAL
 
 ```powershell
 streamlit run app.py
@@ -259,7 +259,7 @@ Open the local URL displayed in your terminal. The default is:
 http://localhost:8501
 ```
 
-### Optional — Run the model tests
+### Optional - Run the model tests
 
 ```powershell
 python tests\test_models.py
@@ -307,8 +307,8 @@ NEYTHAL follows these principles:
 
 1. **Species observations are not population counts.** Occurrence records depend on sampling and reporting effort.
 2. **Chlorophyll-a is an indicator, not proof of pollution.** Natural algal blooms, upwelling and other processes can affect measurements.
-3. **Habitat maps are reference layers.** They do not confirm current habitat condition or prove that an unmapped location is habitat-free.
-4. **Seaweed and seagrass are different.** Seaweed cultivation may be explored as a bioenergy feedstock, while seagrass is treated as a habitat and blue-carbon asset. Seagrass must not be harvested for energy.
+3. **Habitat maps are reference layers.** They do not confirm current habitat condition or prove that an unmapped location is habitat - free.
+4. **Seaweed and seagrass are different.** Seaweed cultivation may be explored as a bioenergy feedstock, while seagrass is treated as a habitat and blue - carbon asset. Seagrass must not be harvested for energy.
 5. **Energy estimates are hypothetical.** Actual production depends on feedstock properties, conversion performance, logistics and energy consumption.
 6. **Carbon estimates are scenarios.** They do not establish measured carbon stocks, additionality, permanence or eligibility for carbon credits.
 7. **Risk scores are prototype screening indicators.** They are not validated ecological damage predictions or official warnings.
@@ -323,12 +323,12 @@ NEYTHAL is a prototype decision-support and educational platform. It is not a su
 Potential future development includes:
 
 - More authoritative regional environmental datasets.
-- Improved habitat-condition and spatial analysis.
+- Improved habitat - condition and spatial analysis.
 - Additional coastal environmental indicators.
 - Improved validation using field measurements.
 - Expanded coastal change monitoring.
-- Community-supported environmental observation workflows.
-- More detailed blue-energy feasibility analysis.
+- Community - supported environmental observation workflows.
+- More detailed blue - energy feasibility analysis.
 - Integration of additional government and scientific data services.
 
 These are potential development directions, not claims of currently operational features.
@@ -338,7 +338,7 @@ These are potential development directions, not claims of currently operational 
 ## 👥 Team
 
 **Elvarix Systems**
-A two-member development team working on marine environmental intelligence, data integration, interactive visualization and prototype AI decision-support tools.
+A two - member development team working on marine environmental intelligence, data integration, interactive visualization and prototype AI decision-support tools.
 
 **Team members:**
 - Barathi Kanimozhi K - Dashboard, data integration, regions, theme, environmental models
@@ -348,7 +348,7 @@ A two-member development team working on marine environmental intelligence, data
 
 ## 🏆 Hackathon Theme
 
-**BUILD 2036 — Climate & Clean Energy**
+**BUILD 2036 - Climate & Clean Energy**
 
 NEYTHAL explores how accessible environmental intelligence and responsible technology can contribute to marine conservation and sustainable blue-economy thinking.
 
@@ -356,7 +356,7 @@ NEYTHAL explores how accessible environmental intelligence and responsible techn
 
 <p align="center">
 
-### 🌊 NEYTHAL — நெய்தல்
+### 🌊 NEYTHAL - நெய்தல்
 
 **Ocean Intelligence. Blue Energy. A Sustainable Future.**
 
